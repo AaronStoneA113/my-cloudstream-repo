@@ -1,0 +1,18 @@
+[
+  {
+    "repo": "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/builds/CS.json",
+    "plugins": ["Bollyflix", "CineStream"]
+  },
+  {
+    "repo": "https://cs.eclipsia.dpdns.org/repo.json",
+    "plugins": ["Eclipsia"]
+  },
+  {
+    "repo": "https://raw.githubusercontent.com/dipender98/Indflix/builds/repo.json",
+    "plugins": ["IndStream"]
+  },
+  {
+    "repo": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
+    "plugins": ["StreamPlay"]
+  }
+]
