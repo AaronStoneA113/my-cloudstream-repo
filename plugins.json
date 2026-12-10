@@ -114,5 +114,26 @@
     "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
     "apiVersion": 1,
     "fileHash": "sha256-2929ba9328205e460080bce13412983845a11b701f3d1ede5130d35207d1edaa"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/dipender98/Indflix/builds/Vegamovies.cs3",
+    "status": 1,
+    "version": 13,
+    "name": "Vegamovies",
+    "internalName": "Vegamovies",
+    "authors": [
+      "Indflix"
+    ],
+    "description": "CloudStream provider that scrapes Vegamovies (Hollywood + Bollywood) with TMDB metadata and live-fill download servers.",
+    "fileSize": 51735,
+    "repositoryUrl": "https://github.com/dipender98/Indflix",
+    "language": "hi",
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/dipender98/Indflix/main/Vegamovies/icon.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-3e89cd3eb376ba2d8ee6b4a8f881674e4ea9906cad0c1cf27b9109462f83a827"
   }
 ]
