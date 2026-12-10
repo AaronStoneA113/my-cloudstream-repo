@@ -1,0 +1,8 @@
+{
+  "name": "Abhishek Repo",
+  "description": "Selected plugins from other repositories, synced automatically",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/AaronStoneA113/my-cloudstream-repo/main/plugins.json"
+  ]
+}
