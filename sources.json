@@ -12,6 +12,10 @@
     "plugins": ["IndStream"]
   },
   {
+    "repo": "https://raw.githubusercontent.com/dipender98/Indflix/builds/repo.json",
+    "plugins": ["IndStream", "VegaMovies"]
+  },
+  {
     "repo": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
     "plugins": ["StreamPlay"]
   }
