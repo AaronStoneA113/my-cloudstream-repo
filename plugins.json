@@ -56,7 +56,7 @@
       "Eclipsia"
     ],
     "description": "Curated collection of Providers",
-    "fileSize": 1137981,
+    "fileSize": 1144389,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -65,7 +65,7 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
     "apiVersion": 1,
-    "fileHash": "sha256-50194cfdc3e161cdacfb15d3a5220863079cbca7e840b664377c4e9e9a0c78a3"
+    "fileHash": "sha256-7d1cbc6581fe70d999c411907fe7109923ee7d79596cc77b41980ebb6659ea2a"
   },
   {
     "url": "https://raw.githubusercontent.com/dipender98/Indflix/builds/IndStream.cs3",
@@ -92,7 +92,7 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
     "status": 1,
-    "version": 750,
+    "version": 752,
     "name": "StreamPlay",
     "internalName": "StreamPlay",
     "authors": [
@@ -100,7 +100,7 @@
       "Hexated"
     ],
     "description": "#1 best extension based on MultiAPI",
-    "fileSize": 2372817,
+    "fileSize": 2371359,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -113,7 +113,7 @@
     ],
     "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
     "apiVersion": 1,
-    "fileHash": "sha256-49031ad90b9ffe8dcf90a50b1d004541428f8012c6868bd50ff391dd656e9a77"
+    "fileHash": "sha256-2dfb74535d280b5ec43d84c16202cdb38c52f1ab8cc1e1cca2538077a1396ede"
   },
   {
     "url": "https://raw.githubusercontent.com/dipender98/Indflix/builds/Vegamovies.cs3",
