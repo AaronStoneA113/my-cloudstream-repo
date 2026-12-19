@@ -56,7 +56,7 @@
       "Eclipsia"
     ],
     "description": "Curated collection of Providers",
-    "fileSize": 1154026,
+    "fileSize": 1158217,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -65,19 +65,19 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
     "apiVersion": 1,
-    "fileHash": "sha256-f81b6e7b2e50459a9d3d7cb3e21befcc9d0809ca6566db573fc6c2a342c69238"
+    "fileHash": "sha256-ea12f6f30400e910afee0dbfa088b90838d83eb2a417305352243e7c90aee4c1"
   },
   {
     "url": "https://raw.githubusercontent.com/dipender98/Indflix/builds/IndStream.cs3",
     "status": 1,
-    "version": 150,
+    "version": 151,
     "name": "IndStream",
     "internalName": "IndStream",
     "authors": [
       "Indflix"
     ],
     "description": "Federated embed-server resolver keyed by TMDB/IMDB id. Races dozens of independent HLS/DASH servers, picks the fastest CDN per title, and exposes multi-language audio + per-quality links.",
-    "fileSize": 557240,
+    "fileSize": 557364,
     "repositoryUrl": "https://github.com/dipender98/Indflix",
     "language": "hi",
     "tvTypes": [
@@ -87,12 +87,12 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/dipender98/Indflix/main/IndStream/icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-91904499678572395f6506ae2bda419ba174b1ef6b24e8cde431bb0dd9fa4da8"
+    "fileHash": "sha256-d5c0a65994ab8f49df4ac52904c4b19ccffe82657d218fb022cd8e15b65c239d"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
     "status": 1,
-    "version": 764,
+    "version": 765,
     "name": "StreamPlay",
     "internalName": "StreamPlay",
     "authors": [
@@ -100,7 +100,7 @@
       "Hexated"
     ],
     "description": "#1 best extension based on MultiAPI",
-    "fileSize": 2455833,
+    "fileSize": 2504423,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -113,7 +113,7 @@
     ],
     "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
     "apiVersion": 1,
-    "fileHash": "sha256-5585debe996d612cd2679e1f5de0824dab192d625d5342c659cb6333eaed0ed5"
+    "fileHash": "sha256-373b7644863c97fec22a52eb81f021bfda53d089664868453c44d2d9d916a349"
   },
   {
     "url": "https://raw.githubusercontent.com/dipender98/Indflix/builds/Vegamovies.cs3",
@@ -134,6 +134,6 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/dipender98/Indflix/main/Vegamovies/icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-d7138c959598dbf62ab50ec8a246e717e1c882c3252cedaa1b9f49066f93a7ad"
+    "fileHash": "sha256-b2c74cb6e4d3e34f8de843adab3e2367543d62d623955d124eb01ddd7a2b1874"
   }
 ]
