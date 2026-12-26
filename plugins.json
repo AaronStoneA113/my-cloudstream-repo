@@ -56,7 +56,7 @@
       "Eclipsia"
     ],
     "description": "Curated collection of Providers",
-    "fileSize": 1166099,
+    "fileSize": 1133523,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -65,7 +65,7 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
     "apiVersion": 1,
-    "fileHash": "sha256-9105d0945e76923fa7ff9242f2e7185df8635b746cd1408e63c201d01b241afd"
+    "fileHash": "sha256-59127a67fce5a5c2457c8e3009fe0a143a0ee579f9818647dcc29251ac0424b4"
   },
   {
     "url": "https://raw.githubusercontent.com/dipender98/Indflix/builds/IndStream.cs3",
