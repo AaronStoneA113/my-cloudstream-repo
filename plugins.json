@@ -49,14 +49,14 @@
   {
     "url": "https://cs.eclipsia.dpdns.org/eclipsia.cs3",
     "status": 1,
-    "version": 28,
+    "version": 29,
     "name": "Eclipsia",
     "internalName": "Eclipsia",
     "authors": [
       "Eclipsia"
     ],
     "description": "Curated collection of Providers",
-    "fileSize": 1170863,
+    "fileSize": 1170891,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -65,19 +65,19 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
     "apiVersion": 1,
-    "fileHash": "sha256-6620421944266720fc2606ab9f37d0a92b562975b04eaae2a45c3e5c9d60c05c"
+    "fileHash": "sha256-5fb9c5e31cc2ea5eaefb8c71578632583fd3c9e09a36a0a17a238ea0bd3becca"
   },
   {
     "url": "https://raw.githubusercontent.com/dipender98/Indflix/builds/IndStream.cs3",
     "status": 1,
-    "version": 151,
+    "version": 152,
     "name": "IndStream",
     "internalName": "IndStream",
     "authors": [
       "Indflix"
     ],
     "description": "Federated embed-server resolver keyed by TMDB/IMDB id. Races dozens of independent HLS/DASH servers, picks the fastest CDN per title, and exposes multi-language audio + per-quality links.",
-    "fileSize": 557364,
+    "fileSize": 554255,
     "repositoryUrl": "https://github.com/dipender98/Indflix",
     "language": "hi",
     "tvTypes": [
@@ -87,7 +87,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/dipender98/Indflix/main/IndStream/icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-d5c0a65994ab8f49df4ac52904c4b19ccffe82657d218fb022cd8e15b65c239d"
+    "fileHash": "sha256-9b3fecc83c3ca3e410ac975ad64cf965015b68bc289a514d070effad09d5b265"
   },
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
@@ -134,6 +134,6 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/dipender98/Indflix/main/Vegamovies/icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-b2c74cb6e4d3e34f8de843adab3e2367543d62d623955d124eb01ddd7a2b1874"
+    "fileHash": "sha256-7c8c22441e3227b6313f1088a1498c268733023a559405f00291cc8400601289"
   }
 ]
