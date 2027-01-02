@@ -49,14 +49,14 @@
   {
     "url": "https://cs.eclipsia.dpdns.org/eclipsia.cs3",
     "status": 1,
-    "version": 30,
+    "version": 31,
     "name": "Eclipsia",
     "internalName": "Eclipsia",
     "authors": [
       "Eclipsia"
     ],
     "description": "Curated collection of Providers",
-    "fileSize": 1171669,
+    "fileSize": 1172485,
     "repositoryUrl": "https://codefloe.com/eclipsia/cloudstream",
     "language": "en",
     "tvTypes": [
@@ -65,7 +65,7 @@
     ],
     "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
     "apiVersion": 1,
-    "fileHash": "sha256-648c414385709d586d29f28fcc939e99154a67dc3527b27acfb2fa3e2d78140b"
+    "fileHash": "sha256-8ca65ce89a3a3a24a2bc7856708a1d1ead63ec212bda2bdfd646715c911f6b30"
   },
   {
     "url": "https://raw.githubusercontent.com/dipender98/Indflix/builds/IndStream.cs3",
@@ -92,7 +92,7 @@
   {
     "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
     "status": 1,
-    "version": 786,
+    "version": 789,
     "name": "StreamPlay",
     "internalName": "StreamPlay",
     "authors": [
@@ -100,7 +100,7 @@
       "Hexated"
     ],
     "description": "#1 best extension based on MultiAPI",
-    "fileSize": 2719075,
+    "fileSize": 2721052,
     "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
     "language": "en",
     "tvTypes": [
@@ -113,7 +113,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/Utils/refs/heads/main/Icons/Streamplay.png",
     "apiVersion": 1,
-    "fileHash": "sha256-b68d90a4ee10cdf4383d0f12785e8c9550e807d3ece8ff957cd458199c9723ec"
+    "fileHash": "sha256-0b3dc5f791a936ec3527caa415a97006ad819013189d915a2d55e8a5446faa6d"
   },
   {
     "url": "https://raw.githubusercontent.com/dipender98/Indflix/builds/Vegamovies.cs3",
